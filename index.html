@@ -6,19 +6,38 @@
 	<title>Mukhammad Abduev - portfolio van een student systeem- en netwerkbeheer</title>
 	<meta name="description" content="Portfolio van Mukhammad Abduev, student systeem- en netwerkbeheer aan AP Hogeschool Antwerpen. Bekijk mijn projecten rond netwerken en Linux.">
 	<link rel="stylesheet" href="css/tailwind.css">
+	<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+	<link rel="icon" href="icon.svg" type="image/svg+xml">
+	<link rel="apple-touch-icon" href="apple-touch-icon.png">
+	<meta name="theme-color" content="#1d4ed8" media="(prefers-color-scheme: light)">
+	<meta name="theme-color" content="#1e3a8a" media="(prefers-color-scheme: dark)">
+	<script defer src="js/menu.js"></script>
+	<script defer src="js/dark-mode.js"></script>
+	<script defer src="js/script.js"></script>
 </head>
-<body class="bg-gray-50 text-gray-800">
-	<a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">Ga naar de inhoud</a>
+<body class="bg-gray-50 dark:bg-gray-900 text-gray-800 dark:text-gray-100">
+	<a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white dark:focus:bg-gray-800 focus:px-4 focus:py-2 focus:text-blue-800 dark:focus:text-blue-300">Ga naar de inhoud</a>
 
-	<header class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b border-gray-200">
+	<header class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b border-gray-200 dark:border-gray-700">
 		<p class="text-xl font-bold">Mukhammad Abduev</p>
+		<button type="button" id="modus-knop" class="ml-auto rounded-lg bg-gray-200 dark:bg-gray-700 px-3 py-2 text-sm text-gray-900 dark:text-gray-100 hover:bg-gray-300 dark:hover:bg-gray-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Donkere modus</button>
 		<input type="checkbox" id="menu-knop" class="peer sr-only">
-		<label for="menu-knop" class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
-		<nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+		<label for="menu-knop" class="ml-2 cursor-pointer rounded-lg border border-gray-300 dark:border-gray-600 px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
+		<nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:ml-4 md:block md:w-auto">
 			<ul class="flex flex-col md:flex-row md:gap-2">
-				<li><a href="index.html" aria-current="page" class="block rounded-lg bg-blue-100 px-3 py-2 font-semibold text-blue-800 focus-visible:outline-2 focus-visible:outline-blue-700">Home</a></li>
-				<li><a href="portfolio.html" class="block rounded-lg px-3 py-2 text-gray-700 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-blue-700">Portfolio</a></li>
-				<li><a href="contact.html" class="block rounded-lg px-3 py-2 text-gray-700 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-blue-700">Contact</a></li>
+				<li><a href="index.html" aria-current="page" class="block rounded-lg bg-blue-100 dark:bg-blue-900 px-3 py-2 font-semibold text-blue-800 dark:text-blue-100 focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Home</a></li>
+				<li class="group relative">
+					<a href="portfolio.html" class="block rounded-lg px-3 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Portfolio</a>
+					<ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-900 p-2 shadow group-hover:block group-focus-within:block">
+						<li><a href="project-homelab.html" class="block rounded px-3 py-2 text-blue-700 dark:text-blue-300 underline hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Homelab opzetten</a></li>
+						<li><a href="project-pc-bouwen.html" class="block rounded px-3 py-2 text-blue-700 dark:text-blue-300 underline hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">PC bouwen</a></li>
+						<li><a href="project-linux-cli.html" class="block rounded px-3 py-2 text-blue-700 dark:text-blue-300 underline hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Linux CLI</a></li>
+						<li><a href="project-netwerk.html" class="block rounded px-3 py-2 text-blue-700 dark:text-blue-300 underline hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Netwerk configureren</a></li>
+						<li><a href="project-firewall.html" class="block rounded px-3 py-2 text-blue-700 dark:text-blue-300 underline hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Firewall instellen</a></li>
+						<li><a href="project-virtualisatie.html" class="block rounded px-3 py-2 text-blue-700 dark:text-blue-300 underline hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Virtualisatie met VM's</a></li>
+					</ul>
+				</li>
+				<li><a href="contact.html" class="block rounded-lg px-3 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Contact</a></li>
 			</ul>
 		</nav>
 	</header>
@@ -28,7 +47,7 @@
 
 			<main id="inhoud" class="md:col-span-2">
 
-				<section class="mb-8 bg-[url(../images/sfeerbeeld1.jpeg)] bg-cover bg-center bg-gray-600 bg-blend-multiply rounded-lg px-6 py-16 text-center">
+				<section class="mb-8 bg-[url(../images/netwerkkabels-switch.webp)] bg-cover bg-center bg-gray-600 bg-blend-multiply rounded-lg px-6 py-16 text-center">
 					<h1 class="mb-3 text-4xl font-bold tracking-tight text-white">Hallo, ik ben Ali</h1>
 					<p class="mb-6 text-lg text-gray-100">Student Systeem en Netwerkbeheer aan de AP Hogeschool Antwerpen</p>
 					<a href="portfolio.html" class="inline-flex items-center gap-2 rounded-lg bg-white px-5 py-2 font-semibold text-gray-900 hover:bg-gray-100">
@@ -41,14 +60,14 @@
 
 				<section class="mt-6 mb-10">
 					<h2 class="text-2xl font-bold mb-4">Over mij</h2>
-					<p class="mb-4 text-lg leading-relaxed text-gray-700">
+					<p class="mb-4 text-lg leading-relaxed text-gray-700 dark:text-gray-300">
 						Ik ben Mukhammad Abduev, maar iedereen noemt mij Ali. Ik studeer Systeem en Netwerkbeheer aan de AP Hogeschool. Netwerken beveiligen en opzoekwerk doen in de IT-wereld vind ik interessant.
 					</p>
-					<p class="mb-4 text-lg leading-relaxed text-gray-700">
-						In mijn vrije tijd heb ik al een homelab opgezet, pc's in elkaar gezet en de Linux command line leren gebruiken. Mijn doel is om later netwerkbeheerder te worden.
+					<p class="mb-4 text-lg leading-relaxed text-gray-700 dark:text-gray-300">
+						In mijn vrije tijd heb ik al een homelab opgezet, pc's in elkaar gezet en de <i>Linux</i> command line leren gebruiken. Mijn doel is om later netwerkbeheerder te worden.
 					</p>
 					<p class="mt-4">
-						<a href="contact.html" class="text-blue-700 no-underline hover:underline">Neem contact op</a>
+						<a href="contact.html" class="text-blue-700 dark:text-blue-300 no-underline hover:underline">Neem contact op</a>
 					</p>
 				</section>
 
@@ -56,27 +75,27 @@
 					<h2 class="text-2xl font-bold mb-4">Recente projecten</h2>
 					<div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
 
-						<article class="overflow-hidden rounded-lg border border-gray-200 bg-white shadow-sm">
-							<img src="images/sfeerbeeld1.jpeg" alt="Netwerkkabels aangesloten op een switch" width="660" height="1178" class="aspect-video w-full object-cover">
+						<article class="overflow-hidden rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 shadow-sm">
+							<img src="images/netwerkkabels-switch.webp" alt="Netwerkkabels aangesloten op een switch" width="660" height="1178" loading="lazy" class="aspect-video w-full object-cover">
 							<div class="p-4">
 								<h3 class="font-bold mb-1">Homelab opzetten</h3>
-								<p class="text-gray-600">Een thuis-netwerk met eigen server en virtuele machines opgezet.</p>
-								<a href="project-homelab.html" class="text-blue-700 no-underline hover:underline">Bekijk project</a>
+								<p class="text-gray-600 dark:text-gray-300">Een thuis-netwerk met eigen server en virtuele machines opgezet.</p>
+								<a href="project-homelab.html" class="text-blue-700 dark:text-blue-300 no-underline hover:underline">Meer over Homelab opzetten</a>
 							</div>
 						</article>
 
-						<article class="overflow-hidden rounded-lg border border-gray-200 bg-white shadow-sm">
-							<img src="images/sfeerbeeld2.jpg" alt="Serverkasten in een datacenter" width="1200" height="801" class="aspect-video w-full object-cover">
+						<article class="overflow-hidden rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 shadow-sm">
+							<img src="images/serverkasten-datacenter.webp" alt="Serverkasten in een datacenter" width="1200" height="801" loading="lazy" class="aspect-video w-full object-cover">
 							<div class="p-4">
 								<h3 class="font-bold mb-1">PC bouwen</h3>
-								<p class="text-gray-600">Zelf een pc samengesteld van losse hardware en geconfigureerd.</p>
-								<a href="project-pc-bouwen.html" class="text-blue-700 no-underline hover:underline">Bekijk project</a>
+								<p class="text-gray-600 dark:text-gray-300">Zelf een pc samengesteld van losse hardware en geconfigureerd.</p>
+								<a href="project-pc-bouwen.html" class="text-blue-700 dark:text-blue-300 no-underline hover:underline">Meer over PC bouwen</a>
 							</div>
 						</article>
 
 					</div>
 					<p class="mt-4">
-						<a href="portfolio.html" class="inline-flex items-center gap-2 rounded-lg bg-gray-200 px-5 py-2 font-semibold text-gray-800 hover:bg-gray-300">
+						<a href="portfolio.html" class="inline-flex items-center gap-2 rounded-lg bg-gray-200 dark:bg-gray-700 px-5 py-2 font-semibold text-gray-800 dark:text-gray-100 hover:bg-gray-300 dark:hover:bg-gray-600">
 						Alle projecten bekijken
 						<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true">
 							<path d="M5 12h14M13 6l6 6-6 6"/>
@@ -87,18 +106,18 @@
 
 			</main>
 
-			<aside class="bg-gray-100 p-4 rounded-lg">
+			<aside class="bg-gray-100 dark:bg-gray-800 p-4 rounded-lg">
 
 				<div class="flex items-center gap-4">
-					<img src="images/profielfoto.jpg" alt="Profielfoto van Ali" width="400" height="400" class="size-24 rounded-full object-cover">
+					<img src="images/profielfoto.jpg" alt="Profielfoto Ali" width="400" height="400" class="size-24 rounded-full object-cover">
 					<div>
 						<p class="text-xl font-bold">Mukhammad Abduev</p>
-						<p class="text-gray-600">Systeem en Netwerkbeheer</p>
+						<p class="text-gray-600 dark:text-gray-300">Systeem en Netwerkbeheer</p>
 					</div>
 				</div>
 
 				<p>
-					<a href="mailto:s167266@ap.be" class="inline-flex rounded-full p-2 text-blue-700 hover:bg-blue-50">
+					<a href="mailto:s167266@ap.be" class="inline-flex rounded-full p-2 text-blue-700 dark:text-blue-300 hover:bg-blue-50 dark:hover:bg-gray-700">
 						<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-6" aria-hidden="true">
 							<rect x="3" y="5" width="18" height="14" rx="2"/>
 							<path d="m3 7 9 6 9-6"/>
@@ -108,7 +127,7 @@
 				</p>
 
 				<h2 class="font-bold mb-2">Vaardigheden</h2>
-				<ul class="text-gray-600 space-y-1">
+				<ul class="text-gray-600 dark:text-gray-300 space-y-1">
 					<li>Netwerken (CCNA)</li>
 					<li>Linux CLI</li>
 					<li>Virtualisatie</li>
@@ -122,8 +141,8 @@
 		</div>
 	</div>
 
-	<footer class="border-t border-gray-200 py-4 text-center text-sm text-gray-600">
-		<p>&copy; 2026 Mukhammad Abduev - AP Hogeschool Antwerpen</p>
+	<footer class="border-t border-gray-200 dark:border-gray-700 py-4 text-center text-sm text-gray-600 dark:text-gray-300">
+		<p>&copy; <span data-jaar>2026</span> Mukhammad Abduev - AP Hogeschool Antwerpen</p>
 	</footer>
 
 </body>

@@ -1,0 +1,46 @@
+{
+	"projecten": [
+		{
+			"titel": "Homelab opzetten",
+			"samenvatting": "Een thuis-netwerk met eigen server en virtuele machines opgezet.",
+			"afbeelding": "images/netwerkkabels-switch.webp",
+			"alt": "Netwerkkabels aangesloten op een switch",
+			"link": "project-homelab.html"
+		},
+		{
+			"titel": "PC bouwen",
+			"samenvatting": "Zelf een pc samengesteld van losse onderdelen en geconfigureerd.",
+			"afbeelding": "images/serverkasten-datacenter.webp",
+			"alt": "Serverkasten in een datacenter",
+			"link": "project-pc-bouwen.html"
+		},
+		{
+			"titel": "Linux CLI",
+			"samenvatting": "De Linux command line geleerd voor systeembeheer en automatisering.",
+			"afbeelding": "images/gang-datacenter.webp",
+			"alt": "Een gang in een datacenter met rijen serverkasten",
+			"link": "project-linux-cli.html"
+		},
+		{
+			"titel": "Netwerk configureren",
+			"samenvatting": "Een kleinschalig netwerk opgezet met VLAN's, routing en DHCP.",
+			"afbeelding": "images/netwerkkabels-switch.webp",
+			"alt": "Netwerkkabels aangesloten op een switch",
+			"link": "project-netwerk.html"
+		},
+		{
+			"titel": "Firewall instellen",
+			"samenvatting": "Een pfSense-firewall geconfigureerd om het thuisnetwerk te beveiligen.",
+			"afbeelding": "images/serverkasten-datacenter.webp",
+			"alt": "Serverkasten in een datacenter",
+			"link": "project-firewall.html"
+		},
+		{
+			"titel": "Virtualisatie met VM's",
+			"samenvatting": "Meerdere virtuele machines opgezet op Proxmox voor testen en leren.",
+			"afbeelding": "images/gang-datacenter.webp",
+			"alt": "Een gang in een datacenter met rijen serverkasten",
+			"link": "project-virtualisatie.html"
+		}
+	]
+}
