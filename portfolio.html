@@ -9,6 +9,16 @@
 	<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 	<link rel="icon" href="icon.svg" type="image/svg+xml">
 	<link rel="apple-touch-icon" href="apple-touch-icon.png">
+	<link rel="canonical" href="https://muhammad-abduev.netlify.app/portfolio.html">
+	<meta property="og:type" content="website">
+	<meta property="og:locale" content="nl_BE">
+	<meta property="og:site_name" content="Mukhammad Abduev">
+	<meta property="og:title" content="Projecten - Mukhammad Abduev">
+	<meta property="og:description" content="Alle IT-projecten van Mukhammad Abduev: een homelab, een zelfgebouwde pc, Linux CLI, VLAN's, een pfSense-firewall en virtuele machines.">
+	<meta property="og:url" content="https://muhammad-abduev.netlify.app/portfolio.html">
+	<meta property="og:image" content="https://muhammad-abduev.netlify.app/images/delen-1200x630.jpg">
+	<meta property="og:image:alt" content="Mukhammad Abduev, student systeem- en netwerkbeheer, met de tekst Portfolio">
+	<meta name="twitter:card" content="summary_large_image">
 	<meta name="theme-color" content="#1d4ed8" media="(prefers-color-scheme: light)">
 	<meta name="theme-color" content="#1e3a8a" media="(prefers-color-scheme: dark)">
 	<script src="js/portfolio.js" defer></script>
@@ -55,13 +65,24 @@
 
 				<div id="projecten" class="mb-10 grid grid-cols-1 gap-6 sm:grid-cols-2"></div>
 
+				<noscript>
+					<ul class="mb-10 list-disc pl-6">
+						<li><a href="project-homelab.html" class="text-blue-700 underline dark:text-blue-300 focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Homelab opzetten</a></li>
+						<li><a href="project-pc-bouwen.html" class="text-blue-700 underline dark:text-blue-300 focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">PC bouwen</a></li>
+						<li><a href="project-linux-cli.html" class="text-blue-700 underline dark:text-blue-300 focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Linux CLI</a></li>
+						<li><a href="project-netwerk.html" class="text-blue-700 underline dark:text-blue-300 focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Netwerk configureren</a></li>
+						<li><a href="project-firewall.html" class="text-blue-700 underline dark:text-blue-300 focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Firewall instellen</a></li>
+						<li><a href="project-virtualisatie.html" class="text-blue-700 underline dark:text-blue-300 focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Virtualisatie met VM's</a></li>
+					</ul>
+				</noscript>
+
 				<template id="sjabloon-project">
 					<article class="overflow-hidden rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 shadow-sm">
 						<div>
 							<a href="" data-veld="link-afbeelding"><img src="images/netwerkkabels-switch.webp" alt="" data-veld="afbeelding" width="1200" height="675" class="aspect-video w-full object-cover"></a>
 						</div>
 						<div class="p-4">
-							<h3 data-veld="titel" class="mb-1 text-xl font-bold"></h3>
+							<h2 data-veld="titel" class="mb-1 text-xl font-bold"></h2>
 							<p data-veld="samenvatting" class="mt-1 text-lg text-gray-600 dark:text-gray-300"></p>
 							<p class="mt-1 text-sm">
 								<a href="" data-veld="link" class="text-blue-700 dark:text-blue-300 no-underline hover:underline">Bekijk project</a>
