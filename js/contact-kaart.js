@@ -1,4 +1,4 @@
-const kaart = L.map("kaart").setView([51.2172, 4.4211], 16);
+const kaart = L.map("kaart").setView([51.2300, 4.4159], 16);
 
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
 	maxZoom: 19,
@@ -13,7 +13,7 @@ const logo = L.icon({
 	popupAnchor: [0, -26]
 });
 
-L.marker([51.2172, 4.4211], { icon: logo, alt: "Station Antwerpen-Centraal", title: "Station Antwerpen-Centraal" })
+L.marker([51.2300, 4.4159], { icon: logo, alt: "Campus Ellermanstraat", title: "Campus Ellermanstraat" })
 	.addTo(kaart)
-	.bindPopup("Station Antwerpen-Centraal")
+	.bindPopup("Campus Ellermanstraat")
 	.openPopup();
